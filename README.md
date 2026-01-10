@@ -20,6 +20,9 @@ Data Science / ML Engineer internship roles.
 - Pandas, NumPy
 - Scikit-learn
 
-## Outcome
-Logistic Regression showed stable and strong performance across
-cross-validation and test data.
+
+## Conclusion
+Among all evaluated models, Logistic Regression showed the most stable
+performance across cross-validation with a good balance of precision,
+recall, and F1-score. Due to its interpretability and consistent results,
+it was selected as the final model.
